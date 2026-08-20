@@ -6,7 +6,7 @@ export default function Hero() {
       id="hero"
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-babyblue"
     >
-      {/* Looping ambient cat video — see /public/videos/hero-cat-loop.mp4 */}
+      {/* Looping ambient cat video from the Vite public directory. */}
       <video
         className="absolute inset-0 w-full h-full object-cover"
         autoPlay
@@ -14,7 +14,10 @@ export default function Hero() {
         loop
         playsInline
       >
-        <source src="/videos/hero-cat-loop.mp4" type="video/mp4" />
+        <source
+          src={`${import.meta.env.BASE_URL}videos/hero-cat-loop.mp4`}
+          type="video/mp4"
+        />
       </video>
 
       {/* Subtle overall darkening so the video doesn't fight with the corner card */}
