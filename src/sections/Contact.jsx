@@ -5,6 +5,7 @@ import { profile } from "../data/portfolio";
 export default function Contact() {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
   const [status, setStatus] = useState("idle"); // idle | sending | success | error
+  const formEndpoint = "https://formspree.io/f/meakewbe";
 
   const items = [
     { label: "GitHub", href: profile.links.github },
@@ -21,17 +22,9 @@ export default function Contact() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-
-    if (profile.contactFormEndpoint.includes("YOUR_FORM_ID")) {
-      // Endpoint hasn't been configured yet — fail loudly instead of
-      // pretending the message sent. See the TODO in src/data/portfolio.js.
-      setStatus("error");
-      return;
-    }
-
     setStatus("sending");
     try {
-      const res = await fetch(profile.contactFormEndpoint, {
+      const res = await fetch(formEndpoint, {
         method: "POST",
         headers: { Accept: "application/json", "Content-Type": "application/json" },
         body: JSON.stringify(formData),
@@ -65,7 +58,12 @@ export default function Contact() {
           >
             <div className="bg-ivory/40 backdrop-blur-md rounded-card p-8 shadow-lg">
               <h3 className="text-2xl font-display font-semibold mb-6 text-ink">Send me a message</h3>
-              <form onSubmit={handleSubmit} className="space-y-5">
+              <form
+                action={formEndpoint}
+                method="POST"
+                onSubmit={handleSubmit}
+                className="space-y-5"
+              >
                 <div>
                   <label className="block text-sm font-medium text-ink mb-2">Name</label>
                   <input

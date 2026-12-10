@@ -7,6 +7,12 @@ import { projects } from "../data/portfolio";
 // reveal tech stack. Click the backdrop or press Escape -> closes.
 // (Auto-scroll still pauses on hover, independent of opening the spotlight.)
 
+const cardToneClasses = {
+  sage: "bg-sage",
+  dustyrose: "bg-dustyrose",
+  babyblue: "bg-babyblue",
+};
+
 const cardVariants = {
   hidden: { y: -100, opacity: 0 },
   show: (i) => ({
@@ -93,7 +99,7 @@ export default function Projects() {
             custom={index}
             variants={cardVariants}
             onClick={() => openCard(project.id)}
-            className={`bg-nude rounded-card p-6 flex flex-col cursor-pointer flex-shrink-0 w-80 h-80
+            className={`${cardToneClasses[project.cardTone] || "bg-nude"} rounded-card p-6 flex flex-col cursor-pointer flex-shrink-0 w-80 h-80
                         transition-all duration-300
                         ${focusedId === project.id ? "opacity-30" : "opacity-100"}
                         ${focusedId && focusedId !== project.id ? "blur-sm opacity-40" : ""}
