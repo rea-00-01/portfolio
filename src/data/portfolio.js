@@ -6,7 +6,7 @@
 export const profile = {
   name: "Riya Kanwar",
   role: "Computer Science Undergraduate",
-  tagline: "AI/ML & software development",
+  tagline: "AI/ML Engineer",
   email: "riya48379@gmail.com",
   phone: "+91-9641937430",
   links: {
@@ -16,18 +16,36 @@ export const profile = {
     // Resume PDF: drop the file at /public/resume.pdf (replace the file directly
     // to update it — filename must stay "resume.pdf", no code changes needed)
     resume: "/resume.pdf",
+    email: "mailto:riya48379@gmail.com",
+    phone: "tel:+919641937430",
 
   },
   contactFormEndpoint: "https://formspree.io/f/meakewbe",
+
 };
 
 // TODO: Riya — write your own personal bio here whenever ready.
 // This is placeholder text adapted from your resume's career objective.
 export const aboutMe = {
-  bio: `Computer Science undergraduate with a strong foundation in programming
-  and a keen interest in AI/ML and software development. I enjoy turning
-  complex problems into clean, working solutions — and I'm always looking
-  for opportunities to build things that matter.`,
+bio: `I'm a Computer Science undergraduate passionate about
+building practical solutions to real-world problems using
+AI/ML. I see technology as a means to make processes
+smarter, solve problems efficiently, and turn complex
+ideas into working solutions.
+
+My projects reflect this approach: DocuMind, a RAG-based
+document analysis system; Deep Learning-Based Channel
+Estimation, exploring CNN architectures for OFDM systems;
+SignBridge, a computer vision-based sign language
+translation project; and CafeScope, a data analytics
+project exploring Jaipur's cafe market.
+
+I enjoy navigating ambiguity, bringing structure to
+complex problems, and taking ideas from exploration
+to implementation. I'm naturally curious, quick to
+explore unfamiliar concepts, and always eager to learn,
+experiment and take on challenges beyond my comfort zone.`,
+
   education: [
     {
       id: "edu-college",
@@ -42,7 +60,7 @@ export const aboutMe = {
       institution: "Vidya Bharati Public School",
       location: "Sikar, Rajasthan",
       degree: "CBSE",
-      years: null,
+      years: "2014–2023",
       url: "http://vps.ac.in",
     },
   ],
@@ -50,26 +68,72 @@ export const aboutMe = {
 
 // Group skills however you like — groups render as separate clusters
 // in the eye-search Skills section.
+
 export const skills = [
   {
     group: "Programming Languages",
-    items: ["Python", "Java", "C", "SQL"],
+    items: ["Python", "SQL", "C/C++"],
   },
   {
-    group: "Web Development",
-    items: ["HTML", "CSS", "JavaScript", "React"],
+    group: "Machine Learning & Deep Learning",
+    items: [
+      "PyTorch",
+      "TensorFlow",
+      "CNN",
+      "SRCNN",
+      "DnCNN",
+      "ResNet",
+      "Model Evaluation",
+    ],
   },
   {
-    group: "Machine Learning",
-    items: ["Scikit-learn", "PCA", "Grid Search", "Model Evaluation","Prompt Engineering"],
+    group: "LLMs & Generative AI",
+    items: [
+      "LLMs",
+      "RAG",
+      "Agentic AI",
+      "LangChain",
+      "Hugging Face",
+      "Prompt Engineering",
+      "Generative AI",
+    ],
   },
   {
-    group: "Data Processing & Analysis",
-    items: ["Pandas", "NumPy", "SciPy", "Seaborn", "Matplotlib"],
+    group: "Data Analysis & Processing",
+    items: [
+      "NumPy",
+      "Pandas",
+      "EDA",
+      "Data Pipelines",
+    ],
   },
   {
-    group: "Tools",
-    items: ["Git", "GitHub"],
+    group: "NLP & Computer Vision",
+    items: [
+      "NLP",
+      "OpenCV",
+      "MediaPipe",
+      "OCR",
+    ],
+  },
+  {
+    group: "Databases & ML Infrastructure",
+    items: [
+      "FAISS",
+      "ChromaDB",
+      "Embeddings",
+      "MySQL",
+      "FastAPI",
+    ],
+  },
+  {
+    group: "MLOps & Cloud Tools",
+    items: [
+      "Docker",
+      "AWS",
+      "Git",
+      "GitHub",
+    ],
   },
 ];
 
